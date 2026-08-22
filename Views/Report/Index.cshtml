@@ -1,0 +1,30 @@
+﻿@model IEnumerable<WebApplication2.Models.CourseStudentViewModel>
+
+@{
+    ViewData["Title"] = "Student Course Report";
+}
+
+<h1>Student Course Report</h1>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Student Name</th>
+            <th>Course Name</th>
+            <th>No. of Subjects</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.StudentName</td>
+                <td>@item.CourseName</td>
+                <td>@item.NumberOfSubjects</td>
+            </tr>
+        }
+    </tbody>
+</table>
